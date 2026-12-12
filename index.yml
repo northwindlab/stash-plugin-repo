@@ -15,10 +15,10 @@
     author: northwindlab
 - id: stash-release-manager
   name: StashReleaseManager
-  version: 0.265.12
-  date: '2026-12-12 10:07:10'
-  path: releases/stash-release-manager-0.265.12.zip
-  sha256: 89a8c1d7a2029cb30edaec7b5c7956989e9988014e75c57b675da53e8a0dcf6f
+  version: 0.265.14
+  date: '2026-12-12 10:43:23'
+  path: releases/stash-release-manager-0.265.14.zip
+  sha256: 1f44e80cc1c7fc7606002c4ca56a2bc05fc0d1e676df9e6488852dd7a7d5a1a0
   requires: []
   metadata:
     description: Tracks new releases of the performers and studios you follow, searches your indexers,
