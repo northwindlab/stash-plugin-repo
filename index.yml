@@ -1,9 +1,9 @@
 - id: stash-plugin-menu
   name: Plugin Menu
-  version: 0.6.1
-  date: '2026-12-09 21:26:10'
-  path: releases/stash-plugin-menu-0.6.1.zip
-  sha256: 1b26a6e61d06a4865dbebc829707984a3c9fb892b09ddabab64e5af460d50394
+  version: 0.7.0
+  date: '2026-12-27 18:29:56'
+  path: releases/stash-plugin-menu-0.7.0.zip
+  sha256: 543a07db1a4ae09159dcad7a5440aeaaec412b7df12e2e9d60ca3e33b8dab6be
   requires: []
   metadata:
     description: One icon in Stash's top bar (next to Statistics) with a drop-down of your plugin pages
